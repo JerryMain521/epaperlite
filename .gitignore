@@ -1,0 +1,92 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Directory metadata
+.directory
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Log files
+*.log
+
+# Build artifacts and directories
+build/
+**/build/
+*.o
+*.obj
+*.a
+*.out
+*.exe
+*.dll
+
+# ESP-IDF specific build outputs
+*.bin
+*.elf
+*.map
+flasher_args.json
+sdkconfig.old
+sdkconfig
+dependencies.lock
+
+# ESP-IDF dependencies
+/components/.idf/
+**/components/.idf/
+managed_components/
+.espressif/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Python cache and packages
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Language servers and IDE local state
+.clangd/
+.clangd
+.ccls-cache/
+compile_commands.json
+.cache/
+.vscode/
+.idea/
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User-specific configuration files
+*.user
+*.workspace
+*.suo
+*.sln.docstates
+
+# Large generated font source kept locally as source material.
+# The firmware uses main/drivers/epd/sarasa_subset.c instead.
+main/assets/fonts/SarasaMonoSC.c
+
+# Datasheets and local reference material
+*.pdf
+
+# Local scratch folders
+新建文件夹/

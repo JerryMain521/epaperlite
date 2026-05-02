@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "drivers/epd/epd_ssd1619a.c"
+        "drivers/epd/sarasa_subset.c"
+    INCLUDE_DIRS
+        "."
+        "drivers/epd"
+    PRIV_REQUIRES
+        spi_flash
+        esp_driver_gpio
+        esp_driver_spi
+        esp_timer
+        freertos
+        log
+)

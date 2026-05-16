@@ -160,3 +160,13 @@ Notes:
 6. Wait for `BUSY` to become inactive.
 
 The MCU only prepares and sends image RAM. The SSD1619A uses its waveform/LUT and high-voltage driver blocks to physically move the e-paper pigment.
+
+---
+# Upper UI 
+## Calender Design
+
+## Real-Time Clock Design
+## Weight Graph Design
+## GitHub Page Design
+## Self-Intro Design
+## Picture Frame Design
